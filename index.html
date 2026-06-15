@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" href="data:,">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Game</title>
+</head>
+
+<body>
+    <div class="controle-buttons">
+        <span>Start Game</span>
+    </div>
+    <div class="info-container">
+        <div class="name">
+            Hello : <span></span>
+        </div>
+        <div class="tries">
+            wrong tries : <span>0</span>
+        </div>
+    </div>
+
+    <div class="parent-btnSound">
+        <button class="btn-sound">
+            <label for="volume" class="muted">
+                <i class="material-symbols-outlined">
+                    No_Sound
+                </i>
+
+            </label>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5" class="input-sound">
+        </button>
+
+    </div>
+    <div class="memory-game-block">
+
+        <div class="game-block" data-animal="3sfoar">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/3sfoar.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="3sfoar">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/3sfoar.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="arnab">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/arnab.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="arnab">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/arnab.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="b8b8an">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/b8b8an.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="b8b8an">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/b8b8an.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="babe-dog">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/babe-dog.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="babe-dog">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/babe-dog.png" alt="photo">
+            </div>
+        </div>
+
+        <div class="game-block" data-animal="cat">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/cat.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="cat">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/cat.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="lion">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/lion.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="lion">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/lion.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="lolo-dog">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/lolo-dog.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="lolo-dog">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/lolo-dog.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="mon2ar">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/mon2ar.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="mon2ar">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/mon2ar.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="sol7afa">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/sol7afa.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="sol7afa">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/sol7afa.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="wihte-arnab">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/wihte-arnab.png" alt="photo">
+            </div>
+        </div>
+        <div class="game-block" data-animal="wihte-arnab">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="./image/wihte-arnab.png" alt="photo">
+            </div>
+        </div>
+    </div>
+    <div class="parentBtn">
+        <button id="btn-restart">
+            restart
+        </button>
+    </div>
+
+    <audio src="./audio/sound-background.mp3" id="backgroundSound" preload="auto" loop></audio>
+    <audio src="./audio/win.wav" id="win" preload="auto"></audio>
+    <audio src="./audio/losing.wav" id="faild" preload="auto"></audio>
+    <audio src="./audio/mixkit-retro-arcade-game-over-470.wav" id="gameOver" preload="auto"></audio>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
